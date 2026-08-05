@@ -1,0 +1,15 @@
+cat << 'EOF' > .gitignore
+# Executables
+allocator_test
+*.exe
+*.out
+
+# Object files
+*.o
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+EOF
