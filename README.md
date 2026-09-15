@@ -1,4 +1,4 @@
-cat << 'EOF' > README.md
+
 # Custom Memory Allocator in C
 
 A lightweight, low-level custom C memory allocator implementing dynamic allocation (`my_malloc`, `my_free`, `my_calloc`, `my_realloc`) over a static 1MB pre-allocated memory pool.
